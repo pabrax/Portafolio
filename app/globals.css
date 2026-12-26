@@ -3,33 +3,33 @@
 @tailwind utilities;
 
 /* Tokens are HSL channels ("H S% L%") so Tailwind can compose opacity modifiers.
-   Palette "cobalt and tangerine on ink"; every text/background pair is >= 4.5:1
-   (checked in T1, see odd/tasks/portfolio-redesign.md). */
+   Palette "steel blue on graphite"; every text/background pair is >= 4.5:1
+   (cobalt and lemon keep their names but now hold steel and pale blue). */
 @layer base {
   :root {
-    --background: 240 27% 98%;
-    --foreground: 233 42% 12%;
+    --background: 220 14% 98%;
+    --foreground: 220 22% 12%;
     --card: 0 0% 100%;
-    --card-foreground: 233 42% 12%;
+    --card-foreground: 220 22% 12%;
     --popover: 0 0% 100%;
-    --popover-foreground: 233 42% 12%;
-    --primary: 17 90% 41%;
+    --popover-foreground: 220 22% 12%;
+    --primary: 212 50% 32%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 233 31% 94%;
-    --secondary-foreground: 233 42% 12%;
-    --muted: 233 31% 94%;
-    --muted-foreground: 232 20% 36%;
-    --accent: 230 100% 95%;
-    --accent-foreground: 232 100% 40%;
-    --cobalt: 232 100% 57%;
-    --cobalt-soft: 230 100% 95%;
-    --lemon: 54 88% 67%;
-    --lemon-foreground: 233 42% 12%;
+    --secondary: 220 14% 93%;
+    --secondary-foreground: 220 22% 12%;
+    --muted: 220 14% 93%;
+    --muted-foreground: 220 10% 36%;
+    --accent: 214 24% 93%;
+    --accent-foreground: 212 50% 28%;
+    --cobalt: 205 22% 36%;
+    --cobalt-soft: 216 18% 94%;
+    --lemon: 211 42% 86%;
+    --lemon-foreground: 220 22% 12%;
     --destructive: 348 80% 42%;
     --destructive-foreground: 0 0% 100%;
-    --border: 232 24% 87%;
-    --input: 232 24% 87%;
-    --ring: 17 90% 41%;
+    --border: 220 12% 85%;
+    --input: 220 12% 85%;
+    --ring: 212 50% 32%;
     --radius: 0.75rem;
     color-scheme: light;
   }
@@ -38,29 +38,29 @@
   .dark,
   .theme-ink {
     color-scheme: dark;
-    --background: 231 37% 7%;
-    --foreground: 47 27% 94%;
-    --card: 230 35% 13%;
-    --card-foreground: 47 27% 94%;
-    --popover: 230 35% 13%;
-    --popover-foreground: 47 27% 94%;
-    --primary: 18 100% 59%;
-    --primary-foreground: 231 37% 7%;
-    --secondary: 231 38% 18%;
-    --secondary-foreground: 47 27% 94%;
-    --muted: 231 38% 18%;
-    --muted-foreground: 231 21% 71%;
-    --accent: 232 50% 21%;
-    --accent-foreground: 230 100% 82%;
-    --cobalt: 230 100% 78%;
-    --cobalt-soft: 232 50% 21%;
-    --lemon: 54 88% 67%;
-    --lemon-foreground: 231 37% 7%;
+    --background: 220 13% 8%;
+    --foreground: 220 12% 94%;
+    --card: 220 12% 12%;
+    --card-foreground: 220 12% 94%;
+    --popover: 220 12% 12%;
+    --popover-foreground: 220 12% 94%;
+    --primary: 211 46% 68%;
+    --primary-foreground: 220 13% 8%;
+    --secondary: 220 11% 17%;
+    --secondary-foreground: 220 12% 94%;
+    --muted: 220 11% 17%;
+    --muted-foreground: 220 9% 68%;
+    --accent: 215 18% 20%;
+    --accent-foreground: 211 50% 82%;
+    --cobalt: 205 20% 70%;
+    --cobalt-soft: 218 13% 11%;
+    --lemon: 211 38% 78%;
+    --lemon-foreground: 220 13% 8%;
     --destructive: 348 80% 66%;
-    --destructive-foreground: 231 37% 7%;
-    --border: 231 32% 24%;
-    --input: 231 32% 24%;
-    --ring: 18 100% 59%;
+    --destructive-foreground: 220 13% 8%;
+    --border: 220 10% 22%;
+    --input: 220 10% 22%;
+    --ring: 211 46% 68%;
   }
 
   * {
