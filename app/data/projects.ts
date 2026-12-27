@@ -32,13 +32,14 @@ export const projects: Project[] = [
     github: "https://github.com/pabrax/naux-discord-bot",
   },
   {
-    title: "Dotfiles",
+    title: "doctool",
     description:
-      "Configuración reproducible de mi entorno principal en Arch Linux: shell, escritorio y herramientas que mantengo como campo de práctica de mi homelab.",
-    technologies: ["Linux (Arch)", "Bash", "Git"],
-    image: "/preview/dotfiles_preview.png",
-    imageAlt: "Captura del entorno configurado con dotfiles",
-    github: "https://github.com/pabrax/dotfiles",
+      "Caja de herramientas web para documentos: 24 utilidades para unir, dividir, comprimir y convertir PDF, imágenes y archivos de Office, con biblioteca e historial de versiones. Interfaz en React y API en FastAPI, desplegadas juntas en un contenedor Docker.",
+    technologies: ["Python", "FastAPI", "React", "TypeScript", "LibreOffice", "Docker"],
+    image: "/preview/doctool_preview.jpeg",
+    imageAlt: "Pantalla de inicio de doctool con sus herramientas para PDF y Office",
+    github: "https://github.com/pabrax/doctool",
+    demo: "https://doctool-im5q.onrender.com/",
   },
   {
     title: "Portafolio",
