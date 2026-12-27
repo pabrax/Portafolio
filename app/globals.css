@@ -4,7 +4,7 @@
 
 /* Tokens are HSL channels ("H S% L%") so Tailwind can compose opacity modifiers.
    Palette "steel blue on graphite"; every text/background pair is >= 4.5:1
-   (cobalt and lemon keep their names but now hold steel and pale blue). */
+   (large color blocks use --brand, so they stay deep blue in both themes). */
 @layer base {
   :root {
     --background: 220 14% 98%;
@@ -21,10 +21,12 @@
     --muted-foreground: 220 10% 36%;
     --accent: 214 24% 93%;
     --accent-foreground: 212 50% 28%;
-    --cobalt: 205 22% 36%;
-    --cobalt-soft: 216 18% 94%;
-    --lemon: 211 42% 86%;
-    --lemon-foreground: 220 22% 12%;
+    --brand: 212 50% 32%;
+    --brand-foreground: 0 0% 100%;
+    --steel: 205 22% 36%;
+    --steel-soft: 216 18% 94%;
+    --mark: 211 42% 86%;
+    --mark-foreground: 220 22% 12%;
     --destructive: 348 80% 42%;
     --destructive-foreground: 0 0% 100%;
     --border: 220 12% 85%;
@@ -52,10 +54,12 @@
     --muted-foreground: 220 9% 68%;
     --accent: 215 18% 20%;
     --accent-foreground: 211 50% 82%;
-    --cobalt: 205 20% 70%;
-    --cobalt-soft: 218 13% 11%;
-    --lemon: 211 38% 78%;
-    --lemon-foreground: 220 13% 8%;
+    --brand: 212 46% 30%;
+    --brand-foreground: 0 0% 100%;
+    --steel: 205 20% 70%;
+    --steel-soft: 218 13% 11%;
+    --mark: 211 38% 78%;
+    --mark-foreground: 220 13% 8%;
     --destructive: 348 80% 66%;
     --destructive-foreground: 220 13% 8%;
     --border: 220 10% 22%;
@@ -113,11 +117,11 @@
     letter-spacing: -0.035em;
   }
 
-  /* Lemon marker behind one phrase per view. */
-  .mark-lemon {
+  /* Pale blue marker behind one phrase per view. */
+  .mark-phrase {
     @apply rounded-sm px-[0.12em];
-    background-color: hsl(var(--lemon));
-    color: hsl(var(--lemon-foreground));
+    background-color: hsl(var(--mark));
+    color: hsl(var(--mark-foreground));
     box-decoration-break: clone;
     -webkit-box-decoration-break: clone;
   }

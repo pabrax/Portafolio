@@ -41,13 +41,17 @@ module.exports = {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
         },
-        cobalt: {
-          DEFAULT: "hsl(var(--cobalt))",
-          soft: "hsl(var(--cobalt-soft))",
+        brand: {
+          DEFAULT: "hsl(var(--brand))",
+          foreground: "hsl(var(--brand-foreground))",
         },
-        lemon: {
-          DEFAULT: "hsl(var(--lemon))",
-          foreground: "hsl(var(--lemon-foreground))",
+        steel: {
+          DEFAULT: "hsl(var(--steel))",
+          soft: "hsl(var(--steel-soft))",
+        },
+        mark: {
+          DEFAULT: "hsl(var(--mark))",
+          foreground: "hsl(var(--mark-foreground))",
         },
         popover: {
           DEFAULT: "hsl(var(--popover))",

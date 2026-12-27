@@ -13,7 +13,7 @@ export function AboutSection() {
       <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5">
           <div className="relative mx-auto w-64 sm:w-72 lg:mx-0 lg:-ml-6 lg:w-80">
-            <div aria-hidden="true" className="absolute inset-0 translate-x-4 translate-y-4 rotate-3 rounded-[2rem] bg-primary" />
+            <div aria-hidden="true" className="absolute inset-0 translate-x-4 translate-y-4 rotate-3 rounded-[2rem] bg-brand" />
             <Image
               src="/images/about_me_pic.png"
               alt={`Retrato de ${profile.name}`}

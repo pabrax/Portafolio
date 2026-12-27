@@ -2,9 +2,9 @@ import { cn } from "../ui/utils";
 
 const tones = {
   paper: "bg-background text-foreground",
-  tint: "bg-cobalt-soft text-foreground",
+  tint: "bg-steel-soft text-foreground",
   ink: "theme-ink",
-  primary: "bg-primary text-primary-foreground",
+  brand: "bg-brand text-brand-foreground",
 } as const;
 
 export type SectionTone = keyof typeof tones;
