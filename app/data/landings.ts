@@ -9,7 +9,6 @@ export type Landing = {
   demo?: string;
 };
 
-/** Concept pages for invented brands. */
 export const landings: Landing[] = [
   {
     slug: "coyuntura",

@@ -2,8 +2,6 @@ import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 import { landings, type Landing } from "@/data/landings";
 import { Button } from "../ui/button";
-import { Section } from "../common/Section";
-import { SectionHeading } from "../common/SectionHeading";
 import { TechList } from "../common/TechBadge";
 import { LandingsCarousel } from "./LandingsCarousel";
 
@@ -38,9 +36,9 @@ function LandingSlide({ landing }: { landing: Landing }) {
       <article aria-labelledby={titleId} className="grid w-full content-start gap-6 rounded-3xl border bg-card p-4 sm:p-6 lg:grid-cols-[1.7fr_1fr] lg:content-stretch lg:gap-8 lg:p-8">
         <LandingCaptures landing={landing} />
         <div className="flex flex-col items-start justify-center">
-          <h3 id={titleId} className="font-display-tight text-3xl lg:text-4xl">
+          <h4 id={titleId} className="font-display-tight text-3xl lg:text-4xl">
             {landing.name}
-          </h3>
+          </h4>
           <p className="mt-2 text-xs font-bold uppercase tracking-widest text-primary">
             {landing.trade} · {landing.area}, Medellín
           </p>
@@ -60,14 +58,13 @@ function LandingSlide({ landing }: { landing: Landing }) {
   );
 }
 
-export function LandingsSection() {
+/** Block of the projects section with the landing pages. */
+export function LandingsShowcase() {
   return (
-    <Section id="landings" titleId="landings-title" tone="tint">
-      <SectionHeading id="landings-title" className="!mb-3">
-        Landing pages
-      </SectionHeading>
-      <p className="mb-8 max-w-2xl text-lg leading-snug text-muted-foreground">
-        Páginas de concepto para marcas inventadas. Cada una resuelve una necesidad distinta.
+    <div id="landings" className="mt-16 scroll-mt-20 sm:mt-20">
+      <h3 className="font-display-tight text-3xl sm:text-4xl">Landing pages</h3>
+      <p className="mb-8 mt-3 max-w-2xl text-lg leading-snug text-muted-foreground">
+        Diseño y desarrollo de principio a fin. Cada una gira en torno a una acción: reservar, pedir, cotizar o probar el producto.
       </p>
 
       <LandingsCarousel names={landings.map((landing) => landing.name)}>
@@ -75,6 +72,6 @@ export function LandingsSection() {
           <LandingSlide key={landing.slug} landing={landing} />
         ))}
       </LandingsCarousel>
-    </Section>
+    </div>
   );
 }
