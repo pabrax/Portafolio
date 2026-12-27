@@ -7,7 +7,7 @@ const icons = { mail: Mail, linkedin: Linkedin, github: Github } as const;
 
 export function ContactSection() {
   return (
-    <Section id="contact" titleId="contact-title" tone="primary" className="pb-24 sm:pb-32">
+    <Section id="contact" titleId="contact-title" tone="brand" className="pb-24 sm:pb-32">
       <SectionHeading id="contact-title" className="!mb-6 !text-display-xl">
         Hablemos
       </SectionHeading>
@@ -18,13 +18,13 @@ export function ContactSection() {
 
       <a
         href="mailto:soypablo0420@gmail.com"
-        className="inline-flex min-h-12 items-center gap-3 rounded-full bg-primary-foreground px-7 py-3 text-base font-semibold text-primary transition-transform hover:-translate-y-0.5"
+        className="inline-flex min-h-12 items-center gap-3 rounded-full bg-brand-foreground px-7 py-3 text-base font-semibold text-brand transition-transform hover:-translate-y-0.5"
       >
         <Mail className="h-5 w-5" aria-hidden="true" />
         Enviar mensaje
       </a>
 
-      <ul className="mt-14 grid gap-6 border-t border-primary-foreground pt-8 sm:grid-cols-3">
+      <ul className="mt-14 grid gap-6 border-t border-brand-foreground/40 pt-8 sm:grid-cols-3">
         {contactLinks.map(({ name, value, href, icon }) => {
           const Icon = icons[icon];
           const external = href.startsWith("http");

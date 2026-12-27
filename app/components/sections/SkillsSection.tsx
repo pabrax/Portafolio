@@ -14,7 +14,7 @@ const tileLayout: Record<string, string> = {
 
 function LeadTile({ category }: { category: SkillCategory }) {
   return (
-    <div className="flex flex-col justify-between rounded-3xl bg-primary p-7 text-primary-foreground sm:p-9 lg:col-span-2 lg:row-span-2">
+    <div className="flex flex-col justify-between rounded-3xl bg-brand p-7 text-brand-foreground sm:p-9 lg:col-span-2 lg:row-span-2">
       <h3 className="text-sm font-bold uppercase tracking-widest">{category.title}</h3>
       <ul aria-label={category.title} className="font-display-tight mt-10 flex flex-wrap gap-x-5 gap-y-1 text-4xl leading-tight sm:text-5xl">
         {category.skills.map((skill) => (
@@ -38,7 +38,7 @@ export function SkillsSection() {
             <div
               key={category.title}
               className={`rounded-3xl p-6 ${tileLayout[category.title] ?? ""} ${
-                category.title === "Cloud" ? "bg-cobalt text-background" : "border bg-card"
+                category.title === "Cloud" ? "bg-steel text-background dark:bg-secondary dark:text-foreground" : "border bg-card"
               }`}
             >
               <h3 className="mb-4 text-sm font-bold uppercase tracking-widest">{category.title}</h3>

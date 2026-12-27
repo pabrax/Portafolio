@@ -27,7 +27,7 @@ export function HeroSection() {
         </h1>
 
         <p className="font-display-tight mt-8 max-w-3xl text-balance animate-fade-up text-display-md [animation-delay:0.4s]">
-          Datos, <span className="mark-lemon">automatización</span> y backend
+          Datos, <span className="mark-phrase">automatización</span> y backend
         </p>
 
         <p className="mt-6 max-w-xl animate-fade-up text-lg leading-relaxed text-muted-foreground [animation-delay:0.5s]">

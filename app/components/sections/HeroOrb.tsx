@@ -50,7 +50,7 @@ function cssColor(cls: string): [number, number, number] {
   el.className = cls;
   el.style.display = "none";
   document.body.appendChild(el);
-  const m = getComputedStyle(el).backgroundColor.match(/[\d.]+/g) ?? ["255", "107", "44"];
+  const m = getComputedStyle(el).backgroundColor.match(/[\d.]+/g) ?? ["41", "78", "122"];
   el.remove();
   return [Number(m[0]) / 255, Number(m[1]) / 255, Number(m[2]) / 255];
 }
@@ -88,9 +88,9 @@ export default function HeroOrb() {
     const u = (n: string) => gl.getUniformLocation(prog, n);
     const uT = u("t"), uLight = u("light");
     const setColors = () => {
-      gl.uniform3fv(u("cBase"), cssColor("bg-primary"));
-      gl.uniform3fv(u("cRim"), cssColor("bg-cobalt"));
-      gl.uniform3fv(u("cSpec"), cssColor("bg-lemon"));
+      gl.uniform3fv(u("cBase"), cssColor("bg-brand"));
+      gl.uniform3fv(u("cRim"), cssColor("bg-steel"));
+      gl.uniform3fv(u("cSpec"), cssColor("bg-mark"));
     };
     setColors();
     const themeObserver = new MutationObserver(setColors);

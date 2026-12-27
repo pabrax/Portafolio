@@ -21,7 +21,7 @@ export function ExperienceSection() {
                   </p>
                 )}
                 <p className="font-display-tight text-2xl leading-tight">{exp.period}</p>
-                <p className="mt-2 font-semibold text-cobalt">{exp.company}</p>
+                <p className="mt-2 font-semibold text-steel">{exp.company}</p>
                 <p className="mt-1 text-sm text-muted-foreground">
                   {exp.location} · {exp.mode} · {exp.duration}
                 </p>
