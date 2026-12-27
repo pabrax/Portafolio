@@ -38,7 +38,7 @@ export const projects: Project[] = [
     title: "RAG para documentos",
     tier: "focus",
     description:
-      "Responde preguntas sobre tus documentos con la cita exacta, y avisa cuando la respuesta no está en ellos. Combina búsqueda por significado y por palabras, y mide su calidad con una batería de preguntas propia.",
+      "Responde preguntas sobre tus documentos con la cita del documento, y avisa cuando la respuesta no está en ellos. Combina búsqueda por significado y por palabras, y mide su calidad con una batería de preguntas propia.",
     technologies: ["Python", "FastAPI", "React", "SQLite", "Embeddings", "OpenRouter"],
     image: "/preview/rag_preview.jpeg",
     imageAlt: "Respuesta del sistema RAG con la cita del documento de origen",
@@ -64,6 +64,6 @@ export const projects: Project[] = [
     image: "/preview/portafolio_preview.jpeg",
     imageAlt: "Vista previa del portafolio",
     github: "https://github.com/pabrax/Portafolio",
-    demo: "https://portafolio-lovat-rho.vercel.app/",
+    demo: "https://portafolio.pabrax.workers.dev/",
   },
 ];
