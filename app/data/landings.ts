@@ -17,6 +17,7 @@ export const landings: Landing[] = [
     area: "Laureles",
     description: "Tocas en una figura la articulación que te duele y reservas una hora de valoración.",
     technologies: ["Astro", "JavaScript", "SVG"],
+    demo: "https://coyuntura.pabrax.workers.dev",
   },
   {
     slug: "pliego",
@@ -25,6 +26,7 @@ export const landings: Landing[] = [
     area: "Carlos E. Restrepo",
     description: "Cuelgas cada lámina a escala en una pared, cambias tamaño y marco, y el pedido sale listo para WhatsApp.",
     technologies: ["Astro", "JavaScript", "Blender"],
+    demo: "https://pliego.pabrax.workers.dev",
   },
   {
     slug: "hierro-claro",
@@ -33,6 +35,7 @@ export const landings: Landing[] = [
     area: "Guayabal",
     description: "Escribes las medidas de una reja, un portón o una escalera y el plano y el precio aproximado cambian al momento.",
     technologies: ["Astro", "JavaScript", "SVG"],
+    demo: "https://hierro-claro.pabrax.workers.dev",
   },
   {
     slug: "tambora",
@@ -41,5 +44,6 @@ export const landings: Landing[] = [
     area: "Ciudad del Río",
     description: "Escoges color e interruptores y pruebas el teclado en 3D escribiendo con el tuyo.",
     technologies: ["Astro", "Three.js", "Blender"],
+    demo: "https://tambora.pabrax.workers.dev",
   },
 ];
