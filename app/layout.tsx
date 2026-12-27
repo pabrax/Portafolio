@@ -11,7 +11,7 @@ const bricolage = Bricolage_Grotesque({
   display: 'swap',
 })
 
-const siteUrl = 'https://portafolio-lovat-rho.vercel.app'
+const siteUrl = 'https://portafolio.pabrax.workers.dev'
 const title = 'Pablo Espinosa (pabrax) | Datos, automatización y backend'
 const description =
   'Especialista de Data y Producto en Servicios Nutresa. Tableros en Power BI y HTML, ETL con Python y SQL sobre AWS, automatización y APIs con FastAPI.'
