@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "portafolio",
+  "compatibility_date": "2026-12-17",
+  // Wrangler builds the site itself, so the deploy does not depend on the dashboard settings.
+  "build": { "command": "npm run build" },
+  // `wrangler preview`, used for branches, requires this block even when it is empty.
+  "previews": {},
+  "assets": { "directory": "./out", "not_found_handling": "404-page" }
+}
