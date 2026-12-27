@@ -5,6 +5,7 @@ import { Button } from "../ui/button";
 import { Section } from "../common/Section";
 import { SectionHeading } from "../common/SectionHeading";
 import { TechList } from "../common/TechBadge";
+import { LandingsShowcase } from "./LandingsShowcase";
 
 function ProjectLinks({ project }: { project: Project }) {
   return (
@@ -130,6 +131,8 @@ export function ProjectsSection() {
           ))}
         </ul>
       </div>
+
+      <LandingsShowcase />
     </Section>
   );
 }
