@@ -3,9 +3,20 @@ import { profile } from "@/data/profile";
 import { Section } from "../common/Section";
 import { SectionHeading } from "../common/SectionHeading";
 
-export function AboutSection() {
-  const [lead, ...rest] = profile.about;
+/** Renders **marked** phrases as highlighted text. */
+function Highlighted({ text }: { text: string }) {
+  return text.split("**").map((part, index) =>
+    index % 2 === 1 ? (
+      <strong key={index} className="font-semibold text-foreground">
+        {part}
+      </strong>
+    ) : (
+      part
+    ),
+  );
+}
 
+export function AboutSection() {
   return (
     <Section id="about" titleId="about-title">
       <SectionHeading id="about-title">Sobre mí</SectionHeading>
@@ -35,10 +46,9 @@ export function AboutSection() {
         </div>
 
         <div className="max-w-prose space-y-5 lg:col-span-7">
-          <p className="text-xl font-medium leading-snug sm:text-2xl">{lead}</p>
-          {rest.map((paragraph) => (
-            <p key={paragraph} className="leading-relaxed text-muted-foreground">
-              {paragraph}
+          {profile.about.map((paragraph) => (
+            <p key={paragraph} className="leading-relaxed text-muted-foreground first:text-lg first:leading-relaxed sm:first:text-xl sm:first:leading-relaxed">
+              <Highlighted text={paragraph} />
             </p>
           ))}
         </div>
