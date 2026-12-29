@@ -109,7 +109,7 @@ const inTier = (tier: Project["tier"]) => projects.filter((project) => project.t
 
 export function ProjectsSection() {
   return (
-    <Section id="projects" titleId="projects-title" tone="ink">
+    <Section id="projects" titleId="projects-title" tone="tint">
       <SectionHeading id="projects-title">Proyectos</SectionHeading>
 
       <div className="space-y-6">
